@@ -21,10 +21,10 @@
   };
   const scriptPath = "/assets/plugin_assets/redmine_glightbox";
   const scriptEl = document.querySelector(
-    "head script[src*='" + scriptPath + "']",
+    "head script[src*='plugin_assets/redmine_glightbox']",
   );
   const homeUrl =
-    scriptEl && scriptEl.src ? scriptEl.src.split(scriptPath)[0] : "";
+    scriptEl && scriptEl.src ? scriptEl.src.split(/\/(?:assets\/)?plugin_assets\/redmine_glightbox/)[0] : "";
   const zoomLevels = [1.2, 1.5, 2, 3, 5];
   const maxZoomScale = zoomLevels[zoomLevels.length - 1];
 
